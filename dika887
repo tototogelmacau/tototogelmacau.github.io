@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>pepekkau</title>
+  <style>
+    body {
+      background-color: black;
+      color: white;
+      text-align: center;
+    }
+
+    h1 {
+      color: red;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>TEKAN DI BAWAH</h1>
+  <p>gak pake lama</p>
+  <button onclick="halo()">PENCET INI TOMBOL </button>
+
+  <script>
+    function halo() {
+      alert("Brisik kali kau benyot anjing babi pukimak ngentot dika anjing tol !");
+    }
+  </script>
+</body>
+
+</html>
